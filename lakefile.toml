@@ -1,0 +1,13 @@
+name = "GraphicMI"
+defaultTargets = ["GraphicMI"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "MinCostFlowAlmostLinear"
+git = "https://github.com/mahdi-jfri/MinCostFlowAlmostLinear.git"
+rev = "f9954ce0cef2b2c1e5b2d76822c95998e93c4177"
+
+[[lean_lib]]
+name = "GraphicMI"

@@ -1,0 +1,21 @@
+# Ignore everything by default, including .lake, local toolchains and editor files.
+*
+
+# Project metadata and reproducible Lake configuration
+!/.gitignore
+!/README.md
+!/LICENSE
+!/lean-toolchain
+!/lakefile.toml
+!/lake-manifest.json
+
+# Lean modules and the license notices for adapted sources
+!/GraphicMI.lean
+!/GraphicMI/
+!/GraphicMI/[A-Z]*.lean
+!/GraphicMI/Cslib/
+!/GraphicMI/Cslib/[A-Z]*.lean
+!/GraphicMI/Cslib/LICENSE
+!/GraphicMI/Ram/
+!/GraphicMI/Ram/[A-Z]*.lean
+!/GraphicMI/Ram/LICENSE-WordRam
